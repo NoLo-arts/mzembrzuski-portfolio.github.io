@@ -4,95 +4,120 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hello!</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/gif" href="obrazki/mój-ryj.png">
-    <meta name="description" content="Oficial page of Mikołaj Zembrzuski - graphic designer, portfolio, contact and proejcts.">
+    <title>Mikołaj "NoLo" Zembrzuski — Portfolio</title>
+    <meta name="description" content="Official portfolio of Mikołaj Zembrzuski (NoLo) — graphic designer and illustrator. Projects, gallery, and contact.">
     <meta name="author" content="Mikołaj Zembrzuski">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
-    <div id="content">
-        <!-- loader -->
-        <div id="loader">
-            <div class="spinner"></div>
-            <p>Loading...</p>
-        </div>
-
-
-
-        <!-- Górny nagłówek z logo i zakładkami -->
-        <header>
-            <div class="logo">
-                <pre><h1> <small><small>Mikołaj</small></small> "NoLo" <small><small>Zembrzuski</small></small></h1></pre>
-            </div>
-            <nav>
+<body class="page-home">
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="logo" href="index.html" aria-label="Mikołaj NoLo Zembrzuski — Home">
+                <span class="logo-sub">Mikołaj</span>
+                <span class="logo-main">"NoLo"</span>
+                <span class="logo-sub">Zembrzuski</span>
+            </a>
+            <nav aria-label="Primary navigation">
                 <ul class="nav-links">
                     <li><a href="AboutMe.html">About</a></li>
                     <li><a href="Gallery.html">Gallery</a></li>
-                    <li> <button id="buttonlike" onclick="scrollToBottom()">Contact</button></li>
+                    <li><a href="#contact" class="js-scroll-contact">Contact</a></li>
                 </ul>
             </nav>
-        </header>
-
-        <!-- Przycisk do scrollowania -->
-        <script>
-            function scrollToBottom() {
-                document.getElementById("Contact").scrollIntoView({
-                    behavior: "smooth",
-                    block: "end"
-                });
-            }
-        </script>
-
-        <!-- Tło wideo -->
-        <div class="video-container">
-            <video autoplay muted loop>
-                <source src="obrazki/Comp 1.mp4" type="video/mp4">
-            </video>
-            
-
-            <!--wszystkie nakładki -->
-            <div class="overlay">
-                <div class="gapindex" ></div>
-                <div id="About" class="about-container">
-                    <h2>About Me</h2>
-                    <p>My name is Mikołaj Zembrzuski, but I'm better known as NoLo. What does "NoLo" means? Nothing
-                        specific, but it's been part of me since 2014. Sometimes I make cool art/projects and this whole
-                        website is about it. </p>
-                    <a href="AboutMe.html" style="text-decoration: none;">
-                        <h3>See more...</h3>
-                    </a>
-                </div>
-                <div class="gapindex"></div>
-                <div class="gallery-container">
-                    <h2>My work:</h2>
-                    <br>
-                    <div class="fotos">
-                        <img src="obrazki/pokój dół.jpg">
-                        <img src="obrazki/daltonizm full res.jpg">
-                        <img src="obrazki/mikolaj-zembrzuski-stoned-jpg.jpg">
-                        <img src="obrazki/yellowfeel (1).jpg">
-                    </div>
-                    <br><br>
-                    <a style="text-decoration: none;" href="Gallery.html">
-                        <h3>Go to gallery...</h3>
-                    </a>
-
-                </div>
-            </div>
-            <!--Contact and shit -->
-            <div class="gapindex"></div>
-            <footer id="Contact" class="Contact-container">
-                <br><br>
-                <H1>Contact</H1>
-                <p>zembrzuskimikolaj@gmail.com</p>
-                <a class="Contactlink" href="https://www.instagram.com/nolo_arts/" style>Instagram</a>
-                <a class="Contactlink" href="https://www.linkedin.com/in/mikołaj-zembrzuski-495576292/">Linked In</a>
-                <br><br><br>
-            </footer>
-            <script src="script.js"></script>
         </div>
+    </header>
+
+    <!-- Scrolling video stage behind homepage sections -->
+    <div class="home-stage">
+        <div class="bg-video-wrap" aria-hidden="true">
+            <video class="bg-video" autoplay muted loop playsinline preload="auto" poster="assets/bg-poster.jpg">
+                <source src="assets/bg-animation.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <main class="home-main">
+            <section class="hero-window" aria-label="Introduction">
+                <a href="#selected-work" class="scroll-hint js-scroll-selected" aria-label="Scroll to selected work">
+                    <span>scroll</span>
+                    <span class="scroll-arrow" aria-hidden="true">↓</span>
+                </a>
+            </section>
+
+            <section id="about" class="home-band">
+                <div class="band-inner band-inner--narrow">
+                    <h2>About Me</h2>
+                    <p class="lead-text">
+                        My name is Mikołaj Zembrzuski, but I'm better known as NoLo. What does "NoLo" mean? Nothing
+                        specific, yet it's been a part of me since 2014. Sometimes I make cool art and graphic design
+                        projects — and this whole website is about them.
+                    </p>
+                    <a class="cta-link" href="AboutMe.html">See more <span aria-hidden="true">→</span></a>
+                </div>
+            </section>
+
+            <div class="window-gap" aria-hidden="true"></div>
+
+            <section id="selected-work" class="home-band">
+                <div class="band-inner">
+                    <div class="section-head">
+                        <h2>Selected work</h2>
+                        <a class="cta-link" href="Gallery.html">Full gallery <span aria-hidden="true">→</span></a>
+                    </div>
+                    <div class="featured-grid">
+                        <a class="featured-card" href="Gallery.html#image-3">
+                            <div class="featured-media">
+                                <img src="assets/img/thumb/room-downstairs-1.jpg" alt="The room downstairs" width="720" height="509" loading="lazy" decoding="async">
+                            </div>
+                            <span class="featured-title">The room downstairs</span>
+                        </a>
+                        <a class="featured-card" href="Gallery.html#image-4">
+                            <div class="featured-media">
+                                <img src="assets/img/thumb/protanopia.jpg" alt="Protanopia" width="509" height="720" loading="lazy" decoding="async">
+                            </div>
+                            <span class="featured-title">Protanopia</span>
+                        </a>
+                        <a class="featured-card" href="Gallery.html#image-1">
+                            <div class="featured-media">
+                                <img src="assets/img/thumb/stoned-again.jpg" alt="Stoned again" width="509" height="720" loading="lazy" decoding="async">
+                            </div>
+                            <span class="featured-title">Stoned again</span>
+                        </a>
+                        <a class="featured-card" href="Gallery.html#image-0">
+                            <div class="featured-media">
+                                <img src="assets/img/thumb/yellowfeel-2.jpg" alt="Yellow feel" width="522" height="720" loading="lazy" decoding="async">
+                            </div>
+                            <span class="featured-title">Yellow feel</span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <div class="window-gap window-gap--sm" aria-hidden="true"></div>
+        </main>
+
+        <footer id="contact" class="site-footer">
+            <div class="footer-inner">
+                <h2>Contact</h2>
+                <div class="contact-email-row">
+                    <a class="contact-email" href="mailto:zembrzuskimikolaj@gmail.com">zembrzuskimikolaj@gmail.com</a>
+                    <button type="button" class="copy-btn" data-copy="zembrzuskimikolaj@gmail.com" aria-label="Copy email address">Copy</button>
+                </div>
+                <div class="social-links">
+                    <a class="contact-link" href="https://www.instagram.com/nolo_arts/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <span class="sep" aria-hidden="true">/</span>
+                    <a class="contact-link" href="https://www.linkedin.com/in/mikołaj-zembrzuski-495576292/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                </div>
+                <p class="footer-note">© Mikołaj "NoLo" Zembrzuski</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js" defer></script>
 </body>
 
 </html>
